@@ -23,7 +23,7 @@ Passionate and interested in various fields <br>
 ## Projects
 | Project Name          | Description                                                                                                          | Role                        | My Activity                                                                                     | Period            |
 | ----------------- | -------------------------------------------------------------------------------------------------------------------- | --------------------------- | ----------------------------------------------------------------------------------------------- | ----------------- |
-| [**PPTX2Markdown**](https://github.com/PPTX2Markdown/PPTX2Markdown) | Industry–academia collaboration project for converting PPTX files into structure-preserving Markdown for RAG systems | Core Developer & Researcher | Developed an OOXML-based PPTX parser for tables, formula, images, headings, and reading order | 2026.02 ~ 2026.06 |
+| [**PPTX2Markdown**](https://github.com/PPTX2Markdown/PPTX2Markdown) | Industry–academia collaboration project for converting PPTX files into structure-preserving Markdown for RAG systems | Core Developer & Researcher | Developed an OOXML-based PPTX parser for tables, formula, images, headings, and reading order | 2026.02 ~ Present |
 
 
 <div>
